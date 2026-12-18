@@ -3,7 +3,6 @@ import { ref } from 'vue'
 
 const props = defineProps({
   domain: { type: String, default: 'mc.wanys.xyz' },
-  ip: { type: String, default: '222.242.112.73' },
   port: { type: String, default: '25565' },
 })
 
@@ -34,13 +33,6 @@ async function copy(text, tag) {
       <button class="server-ip-value" type="button" @click="copy(props.domain, 'domain')">
         <span class="server-ip-text">{{ props.domain }}</span>
         <span class="server-ip-copy">{{ copied === 'domain' ? '已复制 ✓' : '复制' }}</span>
-      </button>
-    </div>
-    <div class="server-ip-row">
-      <span class="server-ip-label">备用 IP</span>
-      <button class="server-ip-value" type="button" @click="copy(props.ip, 'ip')">
-        <span class="server-ip-text">{{ props.ip }}</span>
-        <span class="server-ip-copy">{{ copied === 'ip' ? '已复制 ✓' : '复制' }}</span>
       </button>
     </div>
     <div class="server-ip-row">

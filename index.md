@@ -3,8 +3,8 @@ layout: home
 title: WMSMC服务器
 hero:
   name: WMSMC服务器
-  text: 十二层剧情副本 · 熔炉工坊锻造 · 1.8.9 客户端直连
-  tagline: 三周目｜面向 1.8.9 客户端的长期服：13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环，每局还有随机刷新的隐藏内容。
+  text: 十二层剧情副本 · 熔炉工坊锻造 · 1.26.3 客户端直连
+  tagline: 三周目｜面向 1.26.3 客户端的长期服：13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环，每局还有随机刷新的隐藏内容。
   actions:
     - theme: brand
       text: 立即加入
@@ -46,7 +46,7 @@ features:
 
 <ServerIp domain="mc.wanys.xyz" ip="222.242.112.73" port="25565" />
 
-<StatRow :items='[{"value": "12", "label": "剧情层级", "desc": "T0 ~ T11"}, {"value": "13", "label": "副本地图", "desc": "每局随机隐藏内容"}, {"value": "100", "label": "锻造配方", "desc": "装备 / 升级 / 精炼"}, {"value": "1.8.9", "label": "客户端", "desc": "原版客户端直连"}, {"value": "100", "label": "等级上限", "desc": "每周经验 12000"}]' />
+<StatRow :items='[{"value": "12", "label": "剧情层级", "desc": "T0 ~ T11"}, {"value": "13", "label": "副本地图", "desc": "每局随机隐藏内容"}, {"value": "100", "label": "锻造配方", "desc": "装备 / 升级 / 精炼"}, {"value": "1.26.3", "label": "客户端", "desc": "原版客户端直连"}, {"value": "100", "label": "等级上限", "desc": "每周经验 12000"}]' />
 
 </div>
 
@@ -54,7 +54,7 @@ features:
 
 ## 三步开玩
 
-<Steps :steps='[{"title": "准备客户端", "desc": "用 1.8.9 版本启动器（HMCL / PCL / 官方 1.8.9）连服，不需要装 Geyser，也不需要任何模组。", "code": "mc.wanys.xyz"}, {"title": "进服注册", "desc": "首次进入自动完成注册，出生点在主城。领好新手装备、吃完新手补给。", "code": "/wmshelp"}, {"title": "开副本", "desc": "在「副本菜单」选本层副本进入，击杀 BOSS 拿本层核心材料，回城用熔炉工坊锻第一套层级装备。", "code": "/forge"}]' />
+<Steps :steps='[{"title": "准备客户端", "desc": "用 1.26.3 版本启动器（HMCL / PCL / 官方 1.26.3）连服，不需要装 Geyser，也不需要任何模组。", "code": "mc.wanys.xyz"}, {"title": "进服注册", "desc": "首次进入自动完成注册，出生点在主城。领好新手装备、吃完新手补给。", "code": "/wmshelp"}, {"title": "开副本", "desc": "在「副本菜单」选本层副本进入，击杀 BOSS 拿本层核心材料，回城用熔炉工坊锻第一套层级装备。", "code": "/forge"}]' />
 
 </div>
 
