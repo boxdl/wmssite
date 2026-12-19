@@ -187,9 +187,13 @@ features:
 <div class="link-title">副本图鉴</div>
 <div class="link-desc">每张地图的层级、关卡数、S 基准与入场条件。</div>
 </a>
+<a class="link-card" href="https://wiki.wanys.xyz/mobs/" target="_blank" rel="noopener">
+<div class="link-title">怪物图鉴</div>
+<div class="link-desc">全部小怪、精英与 BOSS 的属性、掉落清单与掉落概率。</div>
+</a>
 <a class="link-card" href="https://wiki.wanys.xyz/bosses/" target="_blank" rel="noopener">
 <div class="link-title">BOSS 图鉴</div>
-<div class="link-desc">12 层 BOSS 的生命、伤害与专属技能类型。</div>
+<div class="link-desc">12 层 BOSS 的生命、护甲、技能类型与完整掉落表。</div>
 </a>
 <a class="link-card" href="https://wiki.wanys.xyz/lottery" target="_blank" rel="noopener">
 <div class="link-title">冥界抽奖</div>
