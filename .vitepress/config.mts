@@ -79,15 +79,15 @@ const sidebar = [
       },
       {
         "text": "副本图鉴",
-        "link": "https://wiki.wanys.xyz/maps/"
+        "link": "https://wiki.wanys.xyz/maps"
       },
       {
         "text": "怪物图鉴",
-        "link": "https://wiki.wanys.xyz/mobs/"
+        "link": "https://wiki.wanys.xyz/mobs"
       },
       {
         "text": "BOSS 图鉴",
-        "link": "https://wiki.wanys.xyz/bosses/"
+        "link": "https://wiki.wanys.xyz/bosses"
       }
     ]
   }

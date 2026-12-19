@@ -43,4 +43,4 @@ title: 新手指南
 
 - 游戏内 `/wmshelp` 看服务器自带帮助。
 - QQ 群 **681752696** 问管理员或老玩家（群公告里也有白名单申请方式）。
-- 更详细的机制说明看 [Wiki 机制页](https://wiki.wanys.xyz//mechanics/)。
+- 更详细的机制说明看 [Wiki 机制页](https://wiki.wanys.xyz/mechanics)。
