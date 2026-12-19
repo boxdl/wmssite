@@ -4,7 +4,7 @@ title: WMSMC服务器
 hero:
   name: WMSMC服务器
   text: 从灰烬到虚渊，十二层深渊等你到底
-  tagline: 慢节奏长期服，不卖数值。13 张地图从灰烬一路向下，装备靠打材料亲手锻。
+  tagline: 慢节奏长期服，不卖数值。从灰烬一路打到虚渊，装备靠打材料亲手锻。
   actions:
     - theme: brand
       text: 立即加入
