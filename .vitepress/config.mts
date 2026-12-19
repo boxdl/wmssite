@@ -18,8 +18,25 @@ const nav = [
     "link": "/guide"
   },
   {
-    "text": "版本",
-    "link": "/updates"
+    "text": "服务器",
+    "items": [
+      {
+        "text": "开服活动",
+        "link": "/events"
+      },
+      {
+        "text": "服务器配置",
+        "link": "/config"
+      },
+      {
+        "text": "玩家守则",
+        "link": "/rules"
+      },
+      {
+        "text": "版本更新",
+        "link": "/updates"
+      }
+    ]
   },
   {
     "text": "FAQ",
@@ -57,6 +74,10 @@ const sidebar = [
         "link": "/features"
       },
       {
+        "text": "开服活动",
+        "link": "/events"
+      },
+      {
         "text": "版本更新",
         "link": "/updates"
       },
@@ -67,8 +88,29 @@ const sidebar = [
     ]
   },
   {
-    "text": "资料库",
+    "text": "服务器",
     "items": [
+      {
+        "text": "玩家守则",
+        "link": "/rules"
+      },
+      {
+        "text": "配置说明",
+        "link": "/config"
+      }
+    ]
+  },
+  {
+    "text": "资料库（Wiki）",
+    "items": [
+      {
+        "text": "十二层故事线",
+        "link": "https://wiki.wanys.xyz/storyline"
+      },
+      {
+        "text": "副本图鉴",
+        "link": "https://wiki.wanys.xyz/maps"
+      },
       {
         "text": "装备图鉴",
         "link": "https://wiki.wanys.xyz/equipment"
@@ -78,12 +120,16 @@ const sidebar = [
         "link": "https://wiki.wanys.xyz/upgrade"
       },
       {
-        "text": "副本图鉴",
-        "link": "https://wiki.wanys.xyz/maps"
+        "text": "套装志",
+        "link": "https://wiki.wanys.xyz/sets"
       },
       {
-        "text": "怪物图鉴",
+        "text": "怪物图鉴 · 掉落连线图",
         "link": "https://wiki.wanys.xyz/mobs"
+      },
+      {
+        "text": "材料速查",
+        "link": "https://wiki.wanys.xyz/materials"
       },
       {
         "text": "BOSS 图鉴",
@@ -95,15 +141,27 @@ const sidebar = [
 
 export default defineConfig({
   title: 'WMSMC服务器 · 官网',
-  description: '三周目 长期服：13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环。',
+  description: '三周目 长期服：从灰烬到虚渊，十二层深渊等你到底。13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环。',
   lang: 'zh-CN',
   cleanUrls: false,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#0093fd' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'WMSMC服务器' }],
+    ['meta', { property: 'og:locale', content: 'zh_CN' }],
+    ['meta', { property: 'og:url', content: 'https://wanys.xyz/' }],
     ['meta', { property: 'og:title', content: 'WMSMC服务器 · 官网' }],
-    ['meta', { property: 'og:description', content: '三周目 长期服：13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环。' }],
+    ['meta', { property: 'og:description', content: '三周目 长期服：从灰烬到虚渊，十二层深渊等你到底。13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环。' }],
+    ['meta', { property: 'og:image', content: 'https://wanys.xyz/og.png' }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'WMSMC服务器 · 从灰烬到虚渊，十二层深渊等你到底' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:title', content: 'WMSMC服务器 · 官网' }],
+    ['meta', { name: 'twitter:description', content: '三周目 长期服：从灰烬到虚渊，十二层深渊等你到底。13 张剧情副本地图、12 层专属 BOSS、完整锻造与经济循环。' }],
+    ['meta', { name: 'twitter:image', content: 'https://wanys.xyz/og.png' }],
   ],
   themeConfig: {
     nav,

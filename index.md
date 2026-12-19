@@ -32,8 +32,8 @@ features:
     details: 隐藏内容每局随机刷新位置与关卡，不卡主线、不剧透，惊喜全靠自己找。
     link: /features#副本
   - title: 资料齐全，不怕迷路
-    details: 装备图鉴、升级路线、副本机制与 BOSS 技能都有完整资料库，新人也能一步不踩坑。
-    link: https://wiki.wanys.xyz/
+    details: 装备图鉴、升级路线、故事线、怪物掉落连线图与全层级材料速查都在 Wiki，新人也能一步不踩坑。
+    link: https://wiki.wanys.xyz/mobs
 ---
 <div class="site-section" style="margin-top: 0; padding-top: 0;">
 
@@ -185,7 +185,7 @@ features:
 
 ## 资料库
 
-<p class="site-section-sub">装备属性、升级消耗、副本机制等细节都在 Wiki 站，不需要下载任何客户端资源。</p>
+<p class="site-section-sub">装备属性、升级消耗、掉落连线图与全层级反查、副本背景故事等细节都在 Wiki 站，不需要下载任何客户端资源。</p>
 
 <div class="link-grid">
 <a class="link-card" href="https://wiki.wanys.xyz/equipment" target="_blank" rel="noopener">
@@ -198,11 +198,23 @@ features:
 </a>
 <a class="link-card" href="https://wiki.wanys.xyz/maps" target="_blank" rel="noopener">
 <div class="link-title">副本图鉴</div>
-<div class="link-desc">每张地图的层级、关卡数、S 基准与入场条件。</div>
+<div class="link-desc">每张地图的背景故事、区域志、BOSS、怪物、材料与套装。</div>
+</a>
+<a class="link-card" href="https://wiki.wanys.xyz/storyline" target="_blank" rel="noopener">
+<div class="link-title">十二层故事线</div>
+<div class="link-desc">从灰烬旷野到虚渊王座，把 13 张地图串成一条完整时间线。</div>
 </a>
 <a class="link-card" href="https://wiki.wanys.xyz/mobs" target="_blank" rel="noopener">
-<div class="link-title">怪物图鉴</div>
-<div class="link-desc">全部小怪、精英与 BOSS 的属性、掉落清单与掉落概率。</div>
+<div class="link-title">怪物图鉴 · 掉落连线图</div>
+<div class="link-desc">可交互掉落连线图、全层级掉落反查，以及完整掉落概率。</div>
+</a>
+<a class="link-card" href="https://wiki.wanys.xyz/materials" target="_blank" rel="noopener">
+<div class="link-title">材料速查</div>
+<div class="link-desc">T2~T11 每层 5 个专属材料：掉落怪物、概率、精炼配方与用途。</div>
+</a>
+<a class="link-card" href="https://wiki.wanys.xyz/sets" target="_blank" rel="noopener">
+<div class="link-title">套装志</div>
+<div class="link-desc">十二套层级装备的来历、寄语与全套属性摘要。</div>
 </a>
 <a class="link-card" href="https://wiki.wanys.xyz/bosses" target="_blank" rel="noopener">
 <div class="link-title">BOSS 图鉴</div>
